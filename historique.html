@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Historique des paiements</title>
+</head>
+<body class="bg-blue-50 flex flex-col md:flex-row min-h-screen">
+
+    <!-- Sidebar responsive -->
+    <aside class="w-full md:w-64 bg-[#1a2a4a] text-white p-6 flex flex-col">
+        <h2 class="text-xl font-bold mb-8">Gestion cotisations</h2>
+        <nav class="space-y-2">
+            <a href="dashboard.html" class="block p-3 hover:bg-blue-800 rounded-lg">Accueil</a>
+            <a href="paiement.html" class="block p-3 hover:bg-blue-800 rounded-lg">Paiements</a>
+            <a href="campagne.html" class="block p-3 hover:bg-blue-800 rounded-lg">Campagne</a>
+            <a href="apprenants.html" class="block p-3 hover:bg-blue-800 rounded-lg">Apprenants</a>
+            <a href="historique.html" class="block bg-blue-600 p-3 rounded-lg">Historique</a>
+            <a href="notifications-gerant.html" class="block p-3 hover:bg-blue-800 rounded-lg">Notifications</a>
+            <a href="index.html" class="block p-3 mt-4 text-red-300 hover:text-red-100">Deconnexion</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-4 md:p-10 overflow-auto">
+        <h1 class="text-2xl font-bold mb-8">Historique des paiements</h1>
+        
+        <!-- Conteneur tableau avec scroll horizontal pour mobile -->
+        <div class="bg-white rounded-2xl shadow-sm overflow-x-auto">
+            <table class="w-full text-center min-w-[500px]">
+                <thead>
+                    <tr class="bg-gray-100">
+                        <th class="p-5">Apprenant</th>
+                        <th class="p-5">Date</th>
+                        <th class="p-5">Type</th>
+                        <th class="p-5">Montant</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr>
+                        <td class="p-5">Ali</td>
+                        <td class="p-5">10/09/2026</td>
+                        <td class="p-5">hebdomadaire</td>
+                        <td class="p-5 font-bold">2 000 FCFA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button class="mt-8 border-2 border-blue-600 text-blue-600 px-10 py-3 rounded-xl w-full md:w-auto hover:bg-blue-600 hover:text-white transition">
+            Suivant
+        </button>
+    </main>
+
+</body>
+</html>

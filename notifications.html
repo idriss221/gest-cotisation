@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Notifications Apprenant</title>
+</head>
+<body class="bg-blue-50 flex flex-col md:flex-row min-h-screen">
+
+    <!-- Sidebar responsive -->
+    <aside class="w-full md:w-72 bg-[#1a2a4a] text-white p-6 md:p-8 flex flex-col justify-between flex-shrink-0">
+        <div>
+            <h2 class="text-xl md:text-2xl font-bold mb-8 md:mb-12">Gestion cotisations</h2>
+            <nav class="space-y-2 md:space-y-6">
+                <a href="apprenant_dashboard.html" class="block p-4 rounded-xl hover:bg-blue-800 font-semibold">Mon Avancement</a>
+                <a href="notifications.html" class="block bg-blue-600 p-4 rounded-xl">Notifications</a>
+            </nav>
+        </div>
+        <a href="index.html" class="text-red-300 p-4 hover:text-red-100 mt-8">Deconnexion</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-4 md:p-10 overflow-auto">
+        <h1 class="text-2xl font-bold mb-8">Notifications</h1>
+        
+        <div class="bg-white rounded-2xl shadow-sm divide-y text-gray-700">
+            <div class="p-6 hover:bg-gray-50 transition">
+                <p class="font-medium">Nouvelle campagne : Anniversaire Juin</p>
+                <p class="text-sm text-gray-400">10/02/2026</p>
+            </div>
+            <div class="p-6 hover:bg-gray-50 transition">
+                <p class="font-medium">Paiement enregistré</p>
+                <p class="text-sm text-gray-400">15/03/2026</p>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

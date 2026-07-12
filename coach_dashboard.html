@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tableau de Bord - Coach</title>
+</head>
+<body class="bg-blue-50 p-4 md:p-8">
+
+    <!-- En-tête -->
+    <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+        <h1 class="text-xl md:text-2xl font-bold text-gray-800">Tableau de Bord - Coach</h1>
+        <div class="flex items-center gap-3 bg-white p-2 px-4 rounded-full shadow-sm">
+            <span class="text-right hidden md:block">
+                <div class="font-bold text-sm">Coach Aly</div>
+                <div class="text-xs text-gray-500">superviseur</div>
+            </span>
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center">👤</div>
+        </div>
+    </div>
+
+    <!-- Stats Responsive : 1 colonne (mobile) -> 2 (tablette) -> 4 (PC) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        <div class="bg-blue-100 p-6 rounded-2xl">
+            <div class="text-sm text-blue-800">Total apprenants</div>
+            <div class="text-3xl font-bold text-blue-900">35</div>
+        </div>
+        <div class="bg-green-100 p-6 rounded-2xl">
+            <div class="text-sm text-green-800">Total collecté</div>
+            <div class="text-2xl font-bold text-green-900">250 000 <span class="text-sm">FCFA</span></div>
+        </div>
+        <div class="bg-red-100 p-6 rounded-2xl">
+            <div class="text-sm text-red-800">En retard</div>
+            <div class="text-3xl font-bold text-red-900">8</div>
+        </div>
+        <div class="bg-green-200 p-6 rounded-2xl">
+            <div class="text-sm text-green-800">Taux d'accroissement</div>
+            <div class="text-3xl font-bold text-green-900">76%</div>
+        </div>
+    </div>
+
+    <!-- Tableau responsive -->
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200 overflow-x-auto">
+        <table class="w-full text-left min-w-[600px]">
+            <thead>
+                <tr class="text-gray-500 border-b">
+                    <th class="pb-4">Nom</th>
+                    <th class="pb-4">Type</th>
+                    <th class="pb-4">Période</th>
+                    <th class="pb-4">Total collecté</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="text-gray-700">
+                    <td class="py-4">anniversaire juin</td>
+                    <td class="py-4">anniversaire</td>
+                    <td class="py-4 text-sm">01/09/2026-12/09/2026</td>
+                    <td class="py-4 font-bold">25 000 FCFA</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

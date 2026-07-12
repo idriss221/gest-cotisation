@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tableau de Bord - Gérant</title>
+</head>
+<body class="bg-blue-50 flex flex-col md:flex-row min-h-screen">
+
+    <aside class="w-full md:w-64 bg-[#1a2a4a] text-white p-6 flex flex-col">
+        <h2 class="text-xl font-bold mb-8">Gestion cotisations</h2>
+        <nav class="space-y-2">
+            <a href="dashboard.html" class="block bg-blue-600 p-3 rounded-lg">Accueil</a>
+            <a href="paiement.html" class="block p-3 hover:bg-blue-800 rounded-lg">Paiements</a>
+            <a href="campagne.html" class="block p-3 hover:bg-blue-800 rounded-lg">Campagne</a>
+            <a href="apprenants.html" class="block p-3 hover:bg-blue-800 rounded-lg">Apprenants</a>
+            <a href="historique.html" class="block p-3 hover:bg-blue-800 rounded-lg">Historique</a>
+            <a href="notifications.html" class="block p-3 hover:bg-blue-800 rounded-lg">Notifications</a>
+            <a href="index.html" class="block p-3 mt-4 text-red-300 hover:text-red-100">Deconnexion</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-4 md:p-8">
+        <header class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+            <h1 class="text-xl font-bold">Tableau de Bord - Gérant</h1>
+            <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm">
+                <span>Idriss Diouf</span> 
+                <div class="w-8 h-8 bg-gray-300 rounded-full"></div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div class="bg-blue-100 p-4 rounded-lg">Total apprenants<div class="text-2xl font-bold text-blue-600">35</div></div>
+            <div class="bg-green-100 p-4 rounded-lg">Total collecté<div class="text-2xl font-bold text-green-700 text-sm md:text-xl">250 000 FCFA</div></div>
+            <div class="bg-red-100 p-4 rounded-lg">En retard<div class="text-2xl font-bold text-red-600">8</div></div>
+            <div class="bg-purple-100 p-4 rounded-lg">Semaines totales<div class="text-2xl font-bold text-purple-600">40</div></div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-sm overflow-x-auto">
+            <table class="w-full text-center min-w-[500px]">
+                <thead class="bg-gray-200">
+                    <tr>
+                        <th class="p-3 text-left">Apprenant</th>
+                        <th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>S5</th>
+                    </tr>
+                </thead>
+                <tbody class="text-center">
+                    <tr><td class="p-3 border text-left">Ali</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td></tr>
+                    <tr><td class="p-3 border text-left">Moussa</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-4">
+            <button class="bg-blue-600 text-white px-6 py-2 rounded w-full sm:w-auto">Ajouter un paiement</button>
+            <button class="border border-blue-600 text-blue-600 px-6 py-2 rounded w-full sm:w-auto">Créer une campagne</button>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Enregistrer paiement</title>
+</head>
+<body class="bg-blue-50 flex flex-col md:flex-row min-h-screen">
+
+    <aside class="w-full md:w-64 bg-[#1a2a4a] text-white p-6 flex flex-col">
+        <h2 class="text-xl font-bold mb-8">Gestion cotisations</h2>
+        <nav class="space-y-2">
+            <a href="dashboard.html" class="block p-3 hover:bg-blue-800 rounded-lg">Accueil</a>
+            <a href="paiement.html" class="block bg-blue-600 p-3 rounded-lg">Paiements</a>
+            <a href="campagne.html" class="block p-3 hover:bg-blue-800 rounded-lg">Campagne</a>
+            <a href="apprenants.html" class="block p-3 hover:bg-blue-800 rounded-lg">Apprenants</a>
+            <a href="historique.html" class="block p-3 hover:bg-blue-800 rounded-lg">Historique</a>
+            <a href="notifications.html" class="block p-3 hover:bg-blue-800 rounded-lg">Notifications</a>
+            <a href="index.html" class="block p-3 mt-4 text-red-300 hover:text-red-100">Deconnexion</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-4 md:p-10 overflow-auto">
+        <h1 class="text-2xl font-bold mb-8">Enregistrer paiement</h1>
+        
+        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm w-full max-w-2xl">
+            <select class="w-full p-4 border rounded-xl mb-6">
+                <option>-- Choisir un apprenant --</option>
+            </select>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold mb-4">Type de paiement</h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center"><input type="radio" name="p" class="mr-2"> Hebdomadaire</label>
+                        <label class="flex items-center"><input type="radio" name="p" class="mr-2"> Anniversaire</label>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <input type="text" placeholder="Semaine" class="w-full p-3 border rounded-xl">
+                    <input type="number" placeholder="Montant (FCFA)" class="w-full p-3 border rounded-xl">
+                </div>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <button class="bg-blue-600 text-white px-8 py-3 rounded-xl w-full sm:w-auto hover:bg-blue-700 transition">
+                    Enregistrer le paiement
+                </button>
+                <button class="bg-gray-200 px-8 py-3 rounded-xl w-full sm:w-auto hover:bg-gray-300 transition">
+                    Annuler
+                </button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
